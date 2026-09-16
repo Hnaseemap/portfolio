@@ -1,0 +1,343 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins', sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    color: #ad795b;
+
+    /* Background Image */
+    background-image: url("image/leaf-black.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    padding: 20px 10%;
+
+    background: rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(8px);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    z-index: 100;
+}
+
+
+/* =========================
+   LOGO
+========================= */
+
+.logo {
+    position: relative;
+
+    font-size: 25px;
+    color: #ad795b;
+    text-decoration: none;
+    font-weight: 600;
+
+    cursor: default;
+
+    opacity: 0;
+    animation: slideRight 1s ease forwards;
+}
+
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.navbar a {
+    display: inline-block;
+
+    font-size: 18px;
+    color: #ad795b;
+    text-decoration: none;
+    font-weight: 500;
+
+    margin-left: 35px;
+
+    transition: 0.3s;
+
+    opacity: 0;
+    animation: slideTop 0.5s ease forwards;
+    animation-delay: calc(0.2s * var(--i));
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #ad795b;
+}
+
+
+/* =========================
+   HOME SECTION
+========================= */
+
+.home {
+    position: relative;
+
+    width: 100%;
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+
+    padding: 100px 10% 50px;
+}
+
+.home-content {
+    max-width: 600px;
+}
+
+
+/* =========================
+   HOME TEXT
+========================= */
+
+.home-content h3 {
+    font-size: 32px;
+    font-weight: 700;
+
+    opacity: 0;
+
+    animation: slideBottom 1s ease forwards;
+    animation-delay: 0.7s;
+}
+
+.home-content h3:nth-of-type(2) {
+    margin-bottom: 30px;
+
+    animation: slideTop 1s ease forwards;
+    animation-delay: 0.7s;
+}
+
+.home-content h3 span {
+    color: #ad795b;
+}
+
+.home-content h1 {
+    font-size: 56px;
+    font-weight: 700;
+
+    margin: -3px 0;
+
+    opacity: 0;
+
+    animation: slideRight 1s ease forwards;
+    animation-delay: 1s;
+}
+
+.home-content p {
+    font-size: 18px;
+    line-height: 1.6;
+
+    margin-bottom: 10px;
+
+    opacity: 0;
+
+    animation: slideLeft 1s ease forwards;
+    animation-delay: 1s;
+}
+
+
+/* =========================
+   SOCIAL MEDIA ICONS
+========================= */
+
+.home-sci a {
+    display: inline-flex;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 40px;
+    height: 40px;
+
+    background: transparent;
+
+    border: 2px solid #ad795b;
+    border-radius: 50%;
+
+    font-size: 20px;
+    color: #ad795b;
+
+    text-decoration: none;
+
+    margin: 30px 15px 30px 0;
+
+    transition: 0.5s ease;
+
+    opacity: 0;
+
+    animation: slideLeft 1s ease forwards;
+    animation-delay: calc(0.2s * var(--i));
+}
+
+.home-sci a:hover {
+    background: #ad795b;
+    color: #081b29;
+
+    box-shadow:
+        0 0 10px #ad795b,
+        0 0 20px #ad795b,
+        0 0 40px #ad795b;
+}
+
+
+/* =========================
+   MORE ABOUT ME BUTTON
+========================= */
+
+.btn-box {
+    display: inline-block;
+
+    padding: 12px 28px;
+
+    background: #ad795b;
+
+    border-radius: 40px;
+
+    font-size: 16px;
+    color: #081b29;
+
+    letter-spacing: 1px;
+
+    text-decoration: none;
+
+    font-weight: 600;
+
+    opacity: 0;
+
+    animation: slideTop 1s ease forwards;
+    animation-delay: 2s;
+
+    box-shadow:
+        0 0 5px #ad795b,
+        0 0 25px #ad795b;
+
+    transition: 0.3s ease;
+}
+
+.btn-box:hover {
+    box-shadow:
+        0 0 5px #ad795b,
+        0 0 25px #ad795b,
+        0 0 50px #ad795b,
+        0 0 100px #ad795b;
+}
+
+
+/* =========================
+   ANIMATIONS
+========================= */
+
+@keyframes slideRight {
+    0% {
+        transform: translateX(-100px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+
+@keyframes slideLeft {
+    0% {
+        transform: translateX(100px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+
+@keyframes slideTop {
+    0% {
+        transform: translateY(100px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+@keyframes slideBottom {
+    0% {
+        transform: translateY(-100px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 768px) {
+
+    .header {
+        padding: 20px 5%;
+    }
+
+    .navbar a {
+        font-size: 15px;
+        margin-left: 15px;
+    }
+
+    .home {
+        padding: 120px 5% 50px;
+    }
+
+    .home-content h3 {
+        font-size: 25px;
+    }
+
+    .home-content h1 {
+        font-size: 42px;
+    }
+
+    .home-content p {
+        font-size: 16px;
+    }
+}
