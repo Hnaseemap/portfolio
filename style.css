@@ -284,4 +284,13 @@ body {
   .about-content p { 
     font-size: 16px; 
 }
+
+  .tech-icons { 
+    gap: 8px; 
+    flex-wrap: nowrap; 
+}
+  .tech-icons img { 
+    width: 34px; 
+    height: 34px; 
+}
 }
