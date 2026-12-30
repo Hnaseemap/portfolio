@@ -186,3 +186,102 @@ body {
 .navbar a.active {
     color: #d4af37;
 }
+
+/* Mobile version */
+@media (max-width: 768px) {
+  html, body { 
+    overflow-x: hidden; 
+}
+  section { 
+    padding: 80px 6% 40px; 
+}
+  .header { 
+    padding: 15px 6%; 
+    flex-wrap: wrap; 
+    gap: 10px; 
+}
+  .logo { font-size: 20px; 
+}
+  .navbar { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 12px; 
+}
+  .navbar a { 
+    font-size: 14px; 
+    margin: 0; 
+}
+  .home { 
+    flex-direction: column; 
+    text-align: center; 
+    gap: 30px; 
+}
+  .home-content h1 { 
+    font-size: 34px; 
+    line-height: 1.2; 
+}
+  .home-content h3 { 
+    font-size: 20px; 
+}
+  .home-content p { 
+    font-size: 15px; 
+}
+  .btn-box { 
+    justify-content: center; 
+    flex-wrap: wrap; 
+}
+  .tech-logos { 
+    justify-content: center; 
+    flex-wrap: wrap; 
+}
+  .home-img img { 
+    width: 260px; 
+    max-width: 85vw; 
+    height: auto; 
+}
+  .about-content h2, 
+  .skills h2 { 
+    font-size: 30px; 
+    text-align: center; 
+}
+    .skills-grid { 
+        grid-template-columns: 1fr; 
+    }
+  img { 
+    max-width: 100%; 
+}
+
+    .portfolio-grid { 
+        grid-template-columns: 1fr; 
+    }
+  .portfolio h2, 
+  .contact h2 { 
+    font-size: 30px; 
+    text-align: center; 
+}
+  .contact-links { 
+    display: flex; 
+    flex-wrap: wrap; 
+    justify-content: center; 
+    gap: 12px; 
+}
+
+  .home, .about, .skills, .portfolio, .contact { 
+    padding: 90px 6% 40px; 
+}
+  .home-img img { 
+    height: 260px; 
+}
+  .project-card { 
+    padding: 24px; 
+}
+  .project-card h3 { 
+    font-size: 24px; 
+}
+  .project-card p, .contact p { 
+    font-size: 16px; 
+}
+  .about-content p { 
+    font-size: 16px; 
+}
+}
