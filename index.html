@@ -23,14 +23,31 @@
             <h3>Hello, It's Me</h3>
             <h1>Naseema Parveen</h1>
             <h3>And I'm a <span>Junior Full Stack Developer</span></h3>
-            <p>I build responsive web applications from front end to back end using React, Java, Spring Boot, Node.js, and MySQL. With 10+ years in customer service, I bring a user-focused mindset to creating clean, intuitive digital experiences.</p>
+            <p>I'm a Junior Full Stack Developer skilled in HTML, CSS, JavaScript, React, Java, Spring Boot, and MySQL. I build responsive, user-focused web applications from front end to back end.</p>
+
+<div class="tech-logos">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" alt="MySQL">
+</div>
+
         </div>
+
+   
+
+        <div class="home-img">
+            <img src="image/profile.jpg" alt="Naseema Parveen">
+        </div>
+
     </section>
 
 <section class="about" id="about">
           <div class="about-content">
     <h2>About <span>Me</span></h2>
-    <p>Detail-oriented Junior Full Stack Developer with a strong foundation in Java, JavaScript, React, Spring Boot, SQL, and modern web development (HTML/CSS, Bootstrap). Skilled in building and deploying full-stack applications, version control (Git/GitHub), and API testing (Postman).</p>
+    <p>Detail-oriented Junior Full Stack Developer with a strong foundation in HTML, CSS, JavaScript, React, Bootstrap, Java, Spring Boot, and MySQL. Skilled in building and deploying full-stack applications, version control (Git/GitHub), and API testing (Postman).</p>
     <p>Transitioning from 10+ years in customer service and CRM management, with proven problem-solving, multitasking, and clear communication skills developed while handling real-time public inquiries in a fast-paced government contact center.</p>
     <p>Recognized for error-free documentation, teamwork, and user-focused solutions. Passionate about combining technical expertise with a customer-centric mindset to build intuitive, high-quality web applications that enhance user experiences.</p>
   </div>
@@ -84,6 +101,26 @@
   </div>
   <p class="contact-email">asiknaseema@gmail.com</p>
 </section>
+
+<script>
+const navLinks = document.querySelectorAll('.navbar a');
+const sections = document.querySelectorAll('section');
+
+window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(section => {
+        if (window.scrollY >= section.offsetTop - 150) {
+            current = section.getAttribute('id');
+        }
+    });
+    navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === '#' + current) {
+            link.classList.add('active');
+        }
+    });
+});
+</script>
     
 </body>
 </html>
