@@ -46,11 +46,11 @@ body {
 }
 
 .home {
-    min-height: 100vh;
+    min-height: auto;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 120px 9% 40px;
+    padding: 140px 9% 60px;
     gap: 40px;
 }
 .home-content {
@@ -81,7 +81,7 @@ body {
 }
 .about {
   min-height: auto;
-  padding: 100px 9% 40px;
+  padding: 40px 9% 40px;
   display: flex;
   align-items: center;
 }
